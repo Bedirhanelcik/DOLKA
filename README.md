@@ -147,7 +147,9 @@ You need **Node.js 18+**.
 3. Go to **Settings → Pages**, set **Source** to *Deploy from a branch*, then choose **main** and **/ (root)**, and save.
 4. After a minute your site is live at `https://YOUR-USERNAME.github.io/dolka/`.
 
-**Netlify / Vercel:** drag and drop the folder onto [app.netlify.com/drop](https://app.netlify.com/drop), or import the repo into Vercel. No build command and no output directory are needed.
+**Vercel:** import the repo. `vercel.json` already sets the build command, the `public` output directory and security headers, so leave the project settings on their defaults.
+
+**Netlify:** drag and drop the folder onto [app.netlify.com/drop](https://app.netlify.com/drop). No build command is needed.
 
 ---
 
@@ -163,6 +165,7 @@ dolka/
 ├── screenshots/        ← images used in this README
 ├── PROMPT.md           ← the original brief and every iteration prompt
 ├── package.json
+├── vercel.json         ← Vercel build and security headers
 └── README.md
 ```
 
