@@ -162,6 +162,9 @@ dolka/
 │   ├── index.src.html  ← editable page: HTML, CSS and JS
 │   ├── studio.js       ← the 3D "studio" that renders every ingredient
 │   └── build.mjs       ← inlines the fonts and studio.js into index.html
+├── favicon.ico         ← browser tab icon (16/32/48 px)
+├── icons/              ← PNG icons for Android, iOS and search results
+├── site.webmanifest    ← app name, icons and theme colour
 ├── screenshots/        ← images used in this README
 ├── PROMPT.md           ← the original brief and every iteration prompt
 ├── package.json
