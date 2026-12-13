@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run build && node -e \"const f=require('fs');f.mkdirSync('public/icons',{recursive:true});for(const x of ['index.html','favicon.ico','site.webmanifest'])f.copyFileSync(x,'public/'+x);for(const x of f.readdirSync('icons'))f.copyFileSync('icons/'+x,'public/icons/'+x)\"",
+  "buildCommand": "npm run build:vercel",
   "outputDirectory": "public",
   "headers": [
     {
