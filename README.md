@@ -132,7 +132,7 @@ Then open **http://localhost:8080**.
 ```bash
 npm install      # installs the three font packages
 npm run build    # writes a fresh index.html
-npm start        # serves the folder on http://localhost:8080
+npm run dev      # serves the folder on http://localhost:8080 (same as npm start)
 ```
 
 You need **Node.js 18+**.

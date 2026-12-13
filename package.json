@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "build": "node src/build.mjs",
-    "start": "npx --yes serve . -l 8080"
+    "start": "npx --yes serve . -l 8080",
+    "dev": "npx --yes serve . -l 8080"
   },
   "devDependencies": {
     "@fontsource-variable/inter-tight": "^5.0.0",
