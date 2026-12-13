@@ -1,0 +1,17 @@
+{
+  "name": "dolka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DOLKA: a fictional protein chocolate brand. Single-file WebGL landing page built with Three.js.",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "start": "npx --yes serve . -l 8080"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter-tight": "^5.0.0",
+    "@fontsource/anton": "^5.0.0",
+    "@fontsource/leckerli-one": "^5.0.0"
+  },
+  "author": "Bedirhan Elçik"
+}
